@@ -1,2 +1,2 @@
 # rossleonardy.github.io
-Devlog for OS dev
+Devlog for open source dev
